@@ -5,7 +5,8 @@
 
 Two players. Nine squares. One winner. A beautifully crafted Tic Tac Toe game with glowing X & O animations, win detection, and a modern dark UI — built from scratch with HTML, CSS & JavaScript.
 
-![Game Screenshot](https://github.com/user-attachments/assets/8ee4afc9-21bf-44d6-b23b-c46e4ad94a04)
+![Game Screenshot](https://github.com/user-attachments/assets/a1c838ec-f175-4f2a-943f-de9ca19bcdb0)
+
 
 
 ## ✨ Features
